@@ -8,4 +8,4 @@ The following are my shitty drawings, pencil drawn because digital art is suicid
 ![My Drawing](20261125_191655.jpg)
 
 3. Another Pokemon S/M OC:
-![My Drawing](20261125_191655.jpg) 
+![My Drawing](20261128_022306.jpg) 
